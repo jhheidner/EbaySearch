@@ -1,0 +1,31 @@
+{
+  "name": "ebay-search-test",
+  "version": "1.0.0",
+  "description": "eBay search test automation using Playwright with POM",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:debug": "playwright test --debug",
+    "report": "playwright show-report",
+    "install-browsers": "playwright install",
+    "setup": "node setup.js"
+  },
+  "keywords": [
+    "playwright",
+    "automation",
+    "testing",
+    "ebay",
+    "pom"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.40.0",
+    "@types/node": "^20.0.0"
+  },
+  "dependencies": {
+    "typescript": "^5.9.2"
+  }
+}
